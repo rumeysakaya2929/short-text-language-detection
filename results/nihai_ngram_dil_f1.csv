@@ -1,0 +1,61 @@
+﻿model,grup,dil,f1
+Karakter,Genel,tr,98.64314789687924
+Karakter,Genel,az,98.84570082449942
+Karakter,Genel,en,93.56425058798375
+Karakter,Genel,de,97.03937007874016
+Karakter,Genel,es,94.10575951498821
+Karakter,Genel,pt,96.59046881053855
+Karakter,Kisa,tr,97.20565149136577
+Karakter,Kisa,az,88.88888888888889
+Karakter,Kisa,en,65.37059538274606
+Karakter,Kisa,de,92.25502781343603
+Karakter,Kisa,es,84.1
+Karakter,Kisa,pt,89.2983699503898
+Karakter,Uzun,tr,99.73715651135005
+Karakter,Uzun,az,99.7181655137074
+Karakter,Uzun,en,99.58484691229891
+Karakter,Uzun,de,99.82556690755045
+Karakter,Uzun,es,99.18740477399696
+Karakter,Uzun,pt,99.33351106371634
+Karakter,1 kelime,tr,92.26361031518626
+Karakter,1 kelime,az,68.42105263157895
+Karakter,1 kelime,en,77.97619047619048
+Karakter,1 kelime,de,66.66666666666666
+Karakter,1 kelime,es,29.78723404255319
+Karakter,1 kelime,pt,95.07829977628636
+Karakter,2 kelime,tr,98.59268194611982
+Karakter,2 kelime,az,94.6969696969697
+Karakter,2 kelime,en,56.43153526970954
+Karakter,2 kelime,de,92.92307692307692
+Karakter,2 kelime,es,85.31540847983455
+Karakter,2 kelime,pt,79.15057915057915
+Sozcuk,Genel,tr,94.11598302687412
+Sozcuk,Genel,az,96.57306044740601
+Sozcuk,Genel,en,91.35747611641858
+Sozcuk,Genel,de,93.97944199706313
+Sozcuk,Genel,es,91.47529575504524
+Sozcuk,Genel,pt,82.10768220617203
+Sozcuk,Kisa,tr,87.63029881862404
+Sozcuk,Kisa,az,71.77914110429448
+Sozcuk,Kisa,en,43.01075268817204
+Sozcuk,Kisa,de,82.76515151515152
+Sozcuk,Kisa,es,75.13751375137514
+Sozcuk,Kisa,pt,55.512321660181584
+Sozcuk,Uzun,tr,98.56870229007633
+Sozcuk,Uzun,az,98.65841073271415
+Sozcuk,Uzun,en,99.53246753246752
+Sozcuk,Uzun,de,99.87552900174259
+Sozcuk,Uzun,es,99.03307888040712
+Sozcuk,Uzun,pt,98.38581635353269
+Sozcuk,1 kelime,tr,42.173913043478265
+Sozcuk,1 kelime,az,43.333333333333336
+Sozcuk,1 kelime,en,28.57142857142857
+Sozcuk,1 kelime,de,36.84210526315789
+Sozcuk,1 kelime,es,15.789473684210526
+Sozcuk,1 kelime,pt,66.56534954407294
+Sozcuk,2 kelime,tr,96.31774927596194
+Sozcuk,2 kelime,az,78.49056603773586
+Sozcuk,2 kelime,en,48.9977728285078
+Sozcuk,2 kelime,de,83.57487922705315
+Sozcuk,2 kelime,es,76.41723356009071
+Sozcuk,2 kelime,pt,41.005025125628144

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Büyük veri setleri
+data/mcv_text_lid.tsv
+
+# Geçici ve deneysel dosyalar
+*.tmp
+*.bak
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Eski deney arşivleri
+eski_proje_dosyalari/
+cok_etiketli_yedek_*/
+
+# Büyük modeller ve geçici çıktılar
+*.joblib
+
+# Local data, model artifacts and secrets
+data/
+models/
+.env
+.env.*
+*.pkl
